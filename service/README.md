@@ -75,4 +75,4 @@ Si la facturation est disponible, le déploiement se fait avec :
 Puis donner l'URL du service à l'Étudiant 1 (`SERVICE_URL=... ./setup_gcp.sh push`)
 et autoriser `pubsub-invoker` avec `roles/run.invoker` (commande en commentaire à la fin de `deploy.sh`).
 
-Auteur : [Nom Prénom], Étudiant 2
+Auteur : Asma NASSIF, Étudiant 2
